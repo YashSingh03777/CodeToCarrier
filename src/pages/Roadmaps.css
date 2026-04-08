@@ -1,0 +1,62 @@
+.roadmap-image {
+  max-width: 300px;  /* larger and uniform image size */
+  height: auto;
+  border-radius: 15px;
+  padding: 15px;
+  background: #f0f4f8;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.roadmap-item h2 {
+  margin-bottom: 20px;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.roadmap-item pre {
+  white-space: pre-wrap; /* keeps line breaks */
+  font-family: inherit;
+  color: #4b5563;
+  line-height: 1.7;
+  font-size: 16px;
+  padding-left: 5px;
+}
+
+/* Timeline effect: optional vertical line on left */
+.roadmaps-container {
+  position: relative;
+}
+
+.roadmaps-container::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 100%;
+  background: #2563eb;
+  z-index: 0;
+}
+
+.roadmap-item {
+  position: relative;
+  z-index: 1; /* above timeline line */
+}
+
+/* Small screen responsiveness */
+@media (max-width: 768px) {
+  .roadmap-item {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .roadmap-image {
+    max-width: 200px;
+    margin-bottom: 20px;
+  }
+
+  .roadmaps-container::before {
+    left: 8px; /* line moves to left for mobile */
+  }
+}

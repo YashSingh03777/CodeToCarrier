@@ -1,0 +1,62 @@
+.packages-container {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 20px;
+  font-family: Arial, sans-serif;
+}
+
+.packages-container h1 {
+  text-align: center;
+  margin-bottom: 50px;
+  color: #111827;
+}
+
+.company-section {
+  margin-bottom: 50px;
+}
+
+.company-content {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.company-image img {
+  max-width: 200px;
+  border-radius: 12px;
+  background: #f0f4f8;
+  padding: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.company-info h2 {
+  margin-bottom: 15px;
+  color: #1f2937;
+}
+
+.company-info p {
+  margin: 4px 0;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* Alternate sections background for better readability */
+.company-section:nth-child(odd) .company-content {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .company-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .company-image img {
+    max-width: 150px;
+    margin-bottom: 15px;
+  }
+}

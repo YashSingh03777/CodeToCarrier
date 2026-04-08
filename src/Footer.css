@@ -1,0 +1,32 @@
+/* CODEXA section full row */
+.footer-codexa {
+  margin-bottom: 40px;
+}
+
+.footer-codexa .logo {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.footer-codexa .tagline {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.footer-codexa .desc {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #666;
+}
+
+/* Bottom description with subtle dark-white background */
+.footer-bottom-desc {
+  background-color: #eaeaea; /* light gray to differentiate */
+  padding: 15px 20px;
+  border-radius: 5px;
+  font-size: 12px; /* smaller text */
+  line-height: 1.4;
+  color: #333; /* dark text for contrast */
+  margin: 20px 0;
+}
